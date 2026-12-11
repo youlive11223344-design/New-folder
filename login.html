@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="uz"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kirish | StarMarket</title><link rel="icon" href="assets/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="top"><a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"><span>StarMarket</span></a></header>
+<main class="formwrap">
+  <h1 id="title">Kirish</h1>
+  <form id="authForm" class="form">
+    <label id="nameRow" hidden>Ismingiz<input id="name" autocomplete="name"></label>
+    <label>Email<input id="email" type="email" required autocomplete="email"></label>
+    <label>Parol (kamida 6 belgi)<input id="password" type="password" minlength="6" required autocomplete="current-password"></label>
+    <p id="msg" class="msg" role="alert"></p>
+    <button class="btn" id="submitBtn" type="submit">Kirish</button>
+  </form>
+  <p class="note"><span id="switchText">Akkauntingiz yo'qmi?</span> <button class="linkbtn" id="switchBtn" type="button">Ro'yxatdan o'tish</button></p>
+</main>
+<script type="module" src="js/login.js"></script>
+</body></html>

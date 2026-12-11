@@ -35,3 +35,12 @@ h2{font-size:24px}
 .note{color:var(--muted);font-size:14px}
 footer{padding:32px 5vw;color:var(--muted);border-top:1px solid var(--line);margin-top:40px}
 @media(max-width:560px){.search{flex-direction:column}}
+.formwrap{max-width:520px;margin:0 auto;padding:48px 5vw}
+.formwrap h1{font-size:32px;margin-bottom:24px}
+.form{display:grid;gap:16px}
+.form label{display:grid;gap:6px;color:var(--muted);font-size:14px}
+.form input,.form select,.form textarea{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:12px 14px;font:inherit;width:100%}
+.form fieldset{border:1px solid var(--line);border-radius:var(--r);padding:16px;display:grid;gap:12px}
+.form legend{color:var(--text);padding:0 6px;font-size:14px}
+.msg{color:#ff8a8a;min-height:1.4em;font-size:14px}
+.linkbtn{background:none;border:0;color:var(--gold);cursor:pointer;font:inherit;text-decoration:underline}

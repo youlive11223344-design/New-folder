@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uz"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akkaunt sotish | StarMarket</title><link rel="icon" href="assets/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="top"><a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"><span>StarMarket</span></a></header>
+<main class="formwrap">
+  <h1>Akkaunt sotish</h1>
+  <form id="sellForm" class="form">
+    <label>O'yin
+      <select id="game" required>
+        <option value="">Tanlang</option>
+        <option>PUBG Mobile</option><option>Free Fire</option><option>Mobile Legends</option>
+        <option>Standoff 2</option><option>Brawl Stars</option><option>Clash of Clans</option>
+        <option>Roblox</option><option>Genshin Impact</option><option>Boshqa</option>
+      </select></label>
+    <label>Sarlavha<input id="title" maxlength="80" required placeholder="Masalan: Conqueror, 85 daraja, 40+ skin"></label>
+    <label>Tavsif<textarea id="desc" maxlength="1000" rows="4" required placeholder="Akkaunt haqida batafsil yozing"></textarea></label>
+    <label>Narx (so'm)<input id="price" type="number" min="1000" step="1000" required></label>
+    <fieldset><legend>Aloqa (kamida bittasini kiriting)</legend>
+      <label>Telefon<input id="phone" type="tel" placeholder="+998 90 123 45 67"></label>
+      <label>Telegram<input id="telegram" placeholder="@username"></label>
+      <label>Instagram<input id="instagram" placeholder="@username"></label>
+    </fieldset>
+    <p class="note">Aloqa ma'lumotlarini faqat ro'yxatdan o'tgan foydalanuvchilar ko'ra oladi. E'loningiz admin tekshiruvidan keyin chiqadi.</p>
+    <p id="msg" class="msg" role="alert"></p>
+    <button class="btn" id="submitBtn" type="submit">E'lonni yuborish</button>
+  </form>
+</main>
+<script type="module" src="js/sell.js"></script>
+</body></html>
