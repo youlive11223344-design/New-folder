@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StarMarket: o'yin akkauntlarini xavfsiz sotib oling va soting</title>
+<meta name="description" content="StarMarket, PUBG Mobile, Free Fire, Mobile Legends va boshqa o'yinlar akkauntlari oldi-sotdi bozori.">
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"><span>StarMarket</span></a>
+  <nav>
+    <a href="index.html">Akkauntlar</a>
+    <a href="#xavfsizlik">Xavfsizlik</a>
+    <a href="admin.html" id="adminLink" hidden>Admin</a>
+    <a class="btn ghost" href="login.html">Kirish</a>
+    <a class="btn" href="sell.html">Akkaunt sotish</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Ishonchli o'yin akkauntlari bozori</h1>
+    <p>Pulingiz akkaunt qo'lingizga tushguncha xavfsiz saqlanadi. Sotuvchi ham to'lovsiz qolmaydi.</p>
+    <form class="search" id="searchForm" role="search">
+      <input id="q" type="search" placeholder="Masalan: Conqueror, 80 daraja, skinlar" aria-label="Akkaunt qidirish">
+      <button class="btn" type="submit">Qidirish</button>
+    </form>
+  </section>
+
+  <section class="listings" aria-labelledby="lt">
+    <div class="bar">
+      <h2 id="lt">Yangi e'lonlar</h2>
+      <div class="chips" id="chips" role="group" aria-label="O'yin bo'yicha filtr"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>Hech narsa topilmadi. Boshqa o'yin yoki so'z bilan urinib ko'ring.</p>
+  </section>
+
+  <section class="safe" id="xavfsizlik">
+    <h2>Savdo qanday himoyalanadi</h2>
+    <ol>
+      <li>Xaridor to'lovni saytga qiladi.</li>
+      <li>Sotuvchi akkaunt ma'lumotlarini xaridorga beradi.</li>
+      <li>Xaridor tekshirib tasdiqlaydi, shundan keyin pul sotuvchiga o'tadi.</li>
+    </ol>
+    <p class="note">Hozircha bu tizim ishga tushirilmagan. Tez orada qo'shiladi.</p>
+  </section>
+</main>
+<footer>© StarMarket</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
