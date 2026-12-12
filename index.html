@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+<script src="js/theme.js"></script>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -39,7 +40,7 @@
       <div class="chips" id="chips" role="group" aria-label="O'yin bo'yicha filtr"></div>
     </div>
     <div class="grid" id="grid"></div>
-    <p class="empty" id="empty" hidden>Hech narsa topilmadi. Boshqa o'yin yoki so'z bilan urinib ko'ring.</p>
+    <p class="empty" id="empty" hidden>Hozircha e'lon topilmadi.</p>
   </section>
 
   <section class="safe" id="xavfsizlik">
@@ -53,6 +54,12 @@
   </section>
 </main>
 <footer>© StarMarket</footer>
-<script src="js/app.js"></script>
+<dialog id="contactDlg"><h3>Aloqa ma'lumotlari</h3><div id="contactBody"></div><form method="dialog"><button class="btn ghost">Yopish</button></form></dialog>
+<dialog id="reportDlg"><form id="reportForm" class="form"><h3>Shikoyat yuborish</h3>
+<label>Sabab<select id="reason" required><option value="">Tanlang</option><option>Pul olib qochdi yoki aldadi</option><option>Akkaunt ma'lumotlari yolg'on</option><option>Akkaunt allaqachon sotilgan</option><option>Soxta rasm yoki tavsif</option><option>Haqorat yoki spam</option><option>Boshqa</option></select></label>
+<label>Izoh ("Boshqa" tanlansa majburiy)<textarea id="comment" maxlength="300" rows="3"></textarea></label>
+<p id="rmsg" class="msg" role="alert"></p>
+<div class="actions"><button class="btn" type="submit">Yuborish</button><button class="btn ghost" type="button" id="rcancel">Bekor qilish</button></div></form></dialog>
+<script type="module" src="js/app.js"></script>
 </body>
 </html>

@@ -3,6 +3,7 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kirish | StarMarket</title><link rel="icon" href="assets/logo.svg">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+<script src="js/theme.js"></script>
 <link rel="stylesheet" href="css/style.css"></head>
 <body>
 <header class="top"><a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"><span>StarMarket</span></a></header>
@@ -11,7 +12,7 @@
   <form id="authForm" class="form">
     <label id="nameRow" hidden>Ismingiz<input id="name" autocomplete="name"></label>
     <label>Email<input id="email" type="email" required autocomplete="email"></label>
-    <label>Parol (kamida 6 belgi)<input id="password" type="password" minlength="6" required autocomplete="current-password"></label>
+    <label>Parol (kamida 6 belgi)<span class="pw"><input id="password" type="password" minlength="6" required autocomplete="current-password"><button class="eye" id="eye" type="button" aria-label="Parolni ko'rsatish"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path id="slash" d="M3 3l18 18" hidden/></svg></button></span></label>
     <p id="msg" class="msg" role="alert"></p>
     <button class="btn" id="submitBtn" type="submit">Kirish</button>
   </form>

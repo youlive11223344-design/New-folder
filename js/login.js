@@ -41,3 +41,10 @@ $("authForm").addEventListener("submit", async e => {
     $("submitBtn").disabled = false;
   }
 });
+
+$("eye").onclick = () => {
+  const p = $("password"), show = p.type === "password";
+  p.type = show ? "text" : "password";
+  document.getElementById("slash").hidden = !show;
+  $("eye").setAttribute("aria-label", show ? "Parolni yashirish" : "Parolni ko'rsatish");
+};
