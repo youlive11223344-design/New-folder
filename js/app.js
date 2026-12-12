@@ -4,7 +4,10 @@ import { collection, getDocs, getDoc, doc, writeBatch, serverTimestamp, query, w
   from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 let listings = [], active = "Hammasi", user = null, target = null;
-onAuthStateChanged(auth, u => { user = u; });
+onAuthStateChanged(auth, async u => {
+  user = u;
+  if (u) try { if ((await getDoc(doc(db, "admins", u.uid))).exists()) document.getElementById("adminLink").hidden = false; } catch {}
+});
 const $ = id => document.getElementById(id);
 const grid = $("grid"), chips = $("chips"), empty = $("empty"), q = $("q");
 const money = n => Number(n).toLocaleString("ru-RU") + " so'm";
